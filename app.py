@@ -1,30 +1,41 @@
 import streamlit as st
 import pandas as pd
 import numpy as np
-import joblib
-import plotly.express as px
 import plotly.graph_objects as go
+from sklearn.preprocessing import StandardScaler, OneHotEncoder
+from sklearn.compose import ColumnTransformer
+from sklearn.ensemble import RandomForestRegressor
 
 # Page Configuration
 st.set_page_config(page_title="Nassau Candy Optimization System", page_icon="🍫", layout="wide")
 
-# Data aur Model Load Karein
+# Data Load aur Live Model Training (No .pkl version mismatch!)
 @st.cache_data
 def load_data():
     df = pd.read_csv("cleaned_nassau_data.csv")
     sim_df = pd.read_csv("simulation_results.csv")
     rec_df = pd.read_csv("top_recommendations.csv")
-    route_df = pd.read_csv("route_clusters.csv")
-    return df, sim_df, rec_df, route_df
+    return df, sim_df, rec_df
 
 @st.cache_resource
-def load_model():
-    model = joblib.load("best_lead_time_model.pkl")
-    preprocessor = joblib.load("preprocessor.pkl")
+def train_live_model(df):
+    features = ['Product Name', 'Current_Factory', 'Region', 'Ship Mode', 'Units', 'Shipping_Distance_KM']
+    X = df[features]
+    y = df['Lead_Time_Days']
+    
+    preprocessor = ColumnTransformer(
+        transformers=[
+            ('num', StandardScaler(), ['Units', 'Shipping_Distance_KM']),
+            ('cat', OneHotEncoder(handle_unknown='ignore'), ['Product Name', 'Current_Factory', 'Region', 'Ship Mode'])
+        ]
+    )
+    X_processed = preprocessor.fit_transform(X)
+    model = RandomForestRegressor(n_estimators=100, random_state=42)
+    model.fit(X_processed, y)
     return model, preprocessor
 
-df, sim_df, rec_df, route_df = load_data()
-model, preprocessor = load_model()
+df, sim_df, rec_df = load_data()
+model, preprocessor = train_live_model(df)
 
 factory_coords = {
     "Lot's O' Nuts": (32.881893, -111.768036),
@@ -58,7 +69,7 @@ st.sidebar.caption(f"Current Balance: **{speed_weight}% Speed** | **{profit_weig
 st.title("🍫 Nassau Candy Distributor: Factory Reallocation System")
 st.markdown("AI-Powered Decision Intelligence for Shipping Lead Time Reduction & Margin Protection")
 
-# Data Filtering for Live Simulation
+# Data Filtering
 filtered_df = df[df['Product Name'] == selected_product].copy()
 if selected_region != "All Regions":
     filtered_df = filtered_df[filtered_df['Region'] == selected_region]
@@ -69,7 +80,7 @@ if len(filtered_df) == 0:
     st.warning("⚠️ Is filter combination ke liye koi order nahi mila. Kripya Region ya Ship Mode 'All' rakhein.")
     st.stop()
 
-# Live Simulation Calculation for Selected Filters
+# Live Simulation Calculation
 curr_factory = filtered_df['Current_Factory'].iloc[0]
 curr_lead_time = filtered_df['Lead_Time_Days'].mean()
 curr_dist = filtered_df['Shipping_Distance_KM'].mean()
@@ -91,7 +102,6 @@ for f_name, (f_lat, f_lon) in factory_coords.items():
     new_prof = avg_profit - cost_impact
     prof_chg = ((new_prof - avg_profit) / avg_profit) * 100
     
-    # Optimization Score based on Slider
     opt_score = (speed_weight/100 * lt_red) + (profit_weight/100 * prof_chg)
     
     live_sim.append({
