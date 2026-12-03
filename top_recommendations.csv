@@ -1,0 +1,32 @@
+Product Name,Current Factory,Simulated Factory,Current Lead Time (Days),Predicted Lead Time (Days),Lead Time Reduction (%),Current Distance (KM),New Distance (KM),Profit Change (%),Risk Status
+Hair Toffee,The Other Factory,Lot's O' Nuts,1455.25,1317.92,9.44,1751.2,1758.6,-0.0,Safe & Optimal
+Hair Toffee,The Other Factory,Wicked Choccy's,1455.25,1326.1,8.87,1751.2,1956.7,-0.12,Safe & Optimal
+Hair Toffee,The Other Factory,Secret Factory,1455.25,1332.1,8.46,1751.2,1788.0,-0.02,Safe & Optimal
+Hair Toffee,The Other Factory,The Other Factory,1455.25,1333.18,8.39,1751.2,1751.2,0.0,Safe & Optimal
+Hair Toffee,The Other Factory,Sugar Shack,1455.25,1337.47,8.09,1751.2,2092.4,-0.19,Safe & Optimal
+Laffy Taffy,Sugar Shack,Wicked Choccy's,1383.1,1306.6,5.53,1901.2,1289.1,0.74,Safe & Optimal
+Laffy Taffy,Sugar Shack,The Other Factory,1383.1,1308.68,5.38,1901.2,1491.8,0.5,Safe & Optimal
+Laffy Taffy,Sugar Shack,Lot's O' Nuts,1383.1,1314.35,4.97,1901.2,3036.1,-1.37,Safe & Optimal
+Laffy Taffy,Sugar Shack,Secret Factory,1383.1,1315.8,4.87,1901.2,1407.9,0.6,Safe & Optimal
+Everlasting Gobstopper,Secret Factory,Sugar Shack,1394.67,1327.76,4.8,1319.1,1846.8,-0.26,Safe & Optimal
+Everlasting Gobstopper,Secret Factory,Lot's O' Nuts,1394.67,1328.79,4.72,1319.1,1699.9,-0.19,Safe & Optimal
+Laffy Taffy,Sugar Shack,Sugar Shack,1383.1,1322.04,4.41,1901.2,1901.2,0.0,Safe & Optimal
+Everlasting Gobstopper,Secret Factory,Secret Factory,1394.67,1342.58,3.73,1319.1,1319.1,0.0,Safe & Optimal
+SweeTARTS,Sugar Shack,Wicked Choccy's,1383.5,1336.35,3.41,1759.2,1510.7,0.57,Safe & Optimal
+Everlasting Gobstopper,Secret Factory,The Other Factory,1394.67,1347.35,3.39,1319.1,954.0,0.18,Safe & Optimal
+SweeTARTS,Sugar Shack,Lot's O' Nuts,1383.5,1340.46,3.11,1759.2,2438.0,-1.55,Safe & Optimal
+SweeTARTS,Sugar Shack,The Other Factory,1383.5,1342.71,2.95,1759.2,1292.5,1.07,Safe & Optimal
+Kazookles,The Other Factory,Secret Factory,1272.99,1237.23,2.81,1639.5,1640.6,-0.03,Safe & Optimal
+SweeTARTS,Sugar Shack,Secret Factory,1383.5,1348.11,2.56,1759.2,1274.5,1.11,Safe & Optimal
+SweeTARTS,Sugar Shack,Sugar Shack,1383.5,1354.16,2.12,1759.2,1759.2,0.0,Safe & Optimal
+Everlasting Gobstopper,Secret Factory,Wicked Choccy's,1394.67,1372.68,1.58,1319.1,1320.8,-0.0,Safe & Optimal
+Kazookles,The Other Factory,The Other Factory,1272.99,1264.94,0.63,1639.5,1639.5,0.0,Safe & Optimal
+Kazookles,The Other Factory,Wicked Choccy's,1272.99,1266.24,0.53,1639.5,1844.1,-4.91,Safe & Optimal
+Wonka Bar - Triple Dazzle Caramel,Wicked Choccy's,Lot's O' Nuts,1325.98,1319.39,0.5,1881.0,2092.6,-0.22,Safe & Optimal
+Lickable Wallpaper,Secret Factory,Wicked Choccy's,1342.03,1335.55,0.48,1509.8,1928.7,-0.84,Safe & Optimal
+Wonka Bar - Nutty Crunch Surprise,Lot's O' Nuts,Wicked Choccy's,1329.57,1324.22,0.4,2112.3,1844.3,0.22,Safe & Optimal
+Wonka Bar - Triple Dazzle Caramel,Wicked Choccy's,Wicked Choccy's,1325.98,1321.39,0.35,1881.0,1881.0,0.0,Safe & Optimal
+Wonka Bar - Nutty Crunch Surprise,Lot's O' Nuts,Secret Factory,1329.57,1325.07,0.34,2112.3,1499.2,0.49,Safe & Optimal
+Wonka Bar - Triple Dazzle Caramel,Wicked Choccy's,Sugar Shack,1325.98,1321.94,0.3,1881.0,1864.6,0.02,Safe & Optimal
+Wonka Bar - Triple Dazzle Caramel,Wicked Choccy's,Secret Factory,1325.98,1324.11,0.14,1881.0,1530.9,0.37,Safe & Optimal
+Wonka Bar - Nutty Crunch Surprise,Lot's O' Nuts,The Other Factory,1329.57,1329.1,0.04,2112.3,1532.2,0.47,Safe & Optimal

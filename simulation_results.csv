@@ -1,0 +1,76 @@
+Product Name,Current Factory,Simulated Factory,Current Lead Time (Days),Predicted Lead Time (Days),Lead Time Reduction (%),Current Distance (KM),New Distance (KM),Profit Change (%),Risk Status
+Wonka Bar - Milk Chocolate,Wicked Choccy's,Lot's O' Nuts,1317.61,1321.35,-0.28,1841.3,2137.7,-0.32,Inefficient (Slower)
+Wonka Bar - Milk Chocolate,Wicked Choccy's,Wicked Choccy's,1317.61,1319.01,-0.11,1841.3,1841.3,0.0,Inefficient (Slower)
+Wonka Bar - Milk Chocolate,Wicked Choccy's,Sugar Shack,1317.61,1328.39,-0.82,1841.3,1866.7,-0.03,Inefficient (Slower)
+Wonka Bar - Milk Chocolate,Wicked Choccy's,Secret Factory,1317.61,1323.17,-0.42,1841.3,1515.2,0.35,Inefficient (Slower)
+Wonka Bar - Milk Chocolate,Wicked Choccy's,The Other Factory,1317.61,1326.88,-0.7,1841.3,1548.7,0.32,Inefficient (Slower)
+Wonka Bar - Triple Dazzle Caramel,Wicked Choccy's,Lot's O' Nuts,1325.98,1319.39,0.5,1881.0,2092.6,-0.22,Safe & Optimal
+Wonka Bar - Triple Dazzle Caramel,Wicked Choccy's,Wicked Choccy's,1325.98,1321.39,0.35,1881.0,1881.0,0.0,Safe & Optimal
+Wonka Bar - Triple Dazzle Caramel,Wicked Choccy's,Sugar Shack,1325.98,1321.94,0.3,1881.0,1864.6,0.02,Safe & Optimal
+Wonka Bar - Triple Dazzle Caramel,Wicked Choccy's,Secret Factory,1325.98,1324.11,0.14,1881.0,1530.9,0.37,Safe & Optimal
+Wonka Bar - Triple Dazzle Caramel,Wicked Choccy's,The Other Factory,1325.98,1327.0,-0.08,1881.0,1572.2,0.33,Inefficient (Slower)
+Wonka Bar - Nutty Crunch Surprise,Lot's O' Nuts,Lot's O' Nuts,1329.57,1331.94,-0.18,2112.3,2112.3,0.0,Inefficient (Slower)
+Wonka Bar - Nutty Crunch Surprise,Lot's O' Nuts,Wicked Choccy's,1329.57,1324.22,0.4,2112.3,1844.3,0.22,Safe & Optimal
+Wonka Bar - Nutty Crunch Surprise,Lot's O' Nuts,Sugar Shack,1329.57,1337.49,-0.6,2112.3,1851.9,0.21,Inefficient (Slower)
+Wonka Bar - Nutty Crunch Surprise,Lot's O' Nuts,Secret Factory,1329.57,1325.07,0.34,2112.3,1499.2,0.49,Safe & Optimal
+Wonka Bar - Nutty Crunch Surprise,Lot's O' Nuts,The Other Factory,1329.57,1329.1,0.04,2112.3,1532.2,0.47,Safe & Optimal
+Wonka Bar -Scrumdiddlyumptious,Lot's O' Nuts,Lot's O' Nuts,1321.46,1323.67,-0.17,2118.9,2118.9,0.0,Inefficient (Slower)
+Wonka Bar -Scrumdiddlyumptious,Lot's O' Nuts,Wicked Choccy's,1321.46,1322.61,-0.09,2118.9,1852.3,0.23,Inefficient (Slower)
+Wonka Bar -Scrumdiddlyumptious,Lot's O' Nuts,Sugar Shack,1321.46,1332.95,-0.87,2118.9,1879.0,0.21,Inefficient (Slower)
+Wonka Bar -Scrumdiddlyumptious,Lot's O' Nuts,Secret Factory,1321.46,1326.59,-0.39,2118.9,1532.3,0.52,Inefficient (Slower)
+Wonka Bar -Scrumdiddlyumptious,Lot's O' Nuts,The Other Factory,1321.46,1330.7,-0.7,2118.9,1557.4,0.49,Inefficient (Slower)
+Wonka Bar - Fudge Mallows,Lot's O' Nuts,Lot's O' Nuts,1314.55,1320.3,-0.44,2151.1,2151.1,0.0,Inefficient (Slower)
+Wonka Bar - Fudge Mallows,Lot's O' Nuts,Wicked Choccy's,1314.55,1318.18,-0.28,2151.1,1827.2,0.32,Inefficient (Slower)
+Wonka Bar - Fudge Mallows,Lot's O' Nuts,Sugar Shack,1314.55,1326.79,-0.93,2151.1,1875.1,0.28,Inefficient (Slower)
+Wonka Bar - Fudge Mallows,Lot's O' Nuts,Secret Factory,1314.55,1322.35,-0.59,2151.1,1517.3,0.63,Inefficient (Slower)
+Wonka Bar - Fudge Mallows,Lot's O' Nuts,The Other Factory,1314.55,1326.26,-0.89,2151.1,1545.8,0.61,Inefficient (Slower)
+Wonka Gum,Secret Factory,Lot's O' Nuts,1306.53,1324.09,-1.34,1373.9,2300.5,-1.71,Inefficient (Slower)
+Wonka Gum,Secret Factory,Wicked Choccy's,1306.53,1322.78,-1.24,1373.9,1566.2,-0.36,Inefficient (Slower)
+Wonka Gum,Secret Factory,Sugar Shack,1306.53,1329.48,-1.76,1373.9,1826.9,-0.84,Inefficient (Slower)
+Wonka Gum,Secret Factory,Secret Factory,1306.53,1321.54,-1.15,1373.9,1373.9,0.0,Inefficient (Slower)
+Wonka Gum,Secret Factory,The Other Factory,1306.53,1324.6,-1.38,1373.9,1378.6,-0.01,Inefficient (Slower)
+Kazookles,The Other Factory,Lot's O' Nuts,1272.99,1248.25,1.94,1639.5,2294.7,-15.72,High Risk (Profit Drop)
+Kazookles,The Other Factory,Wicked Choccy's,1272.99,1266.24,0.53,1639.5,1844.1,-4.91,Safe & Optimal
+Kazookles,The Other Factory,Sugar Shack,1272.99,1203.72,5.44,1639.5,1982.0,-8.22,High Risk (Profit Drop)
+Kazookles,The Other Factory,Secret Factory,1272.99,1237.23,2.81,1639.5,1640.6,-0.03,Safe & Optimal
+Kazookles,The Other Factory,The Other Factory,1272.99,1264.94,0.63,1639.5,1639.5,0.0,Safe & Optimal
+Lickable Wallpaper,Secret Factory,Lot's O' Nuts,1342.03,1343.52,-0.11,1509.8,2169.8,-1.32,Inefficient (Slower)
+Lickable Wallpaper,Secret Factory,Wicked Choccy's,1342.03,1335.55,0.48,1509.8,1928.7,-0.84,Safe & Optimal
+Lickable Wallpaper,Secret Factory,Sugar Shack,1342.03,1345.4,-0.25,1509.8,1817.0,-0.61,Inefficient (Slower)
+Lickable Wallpaper,Secret Factory,Secret Factory,1342.03,1351.18,-0.68,1509.8,1509.8,0.0,Inefficient (Slower)
+Lickable Wallpaper,Secret Factory,The Other Factory,1342.03,1345.11,-0.23,1509.8,1620.2,-0.22,Inefficient (Slower)
+Fizzy Lifting Drinks,Sugar Shack,Lot's O' Nuts,1273.5,1324.43,-4.0,1728.2,2449.0,-0.96,Inefficient (Slower)
+Fizzy Lifting Drinks,Sugar Shack,Wicked Choccy's,1273.5,1322.78,-3.87,1728.2,1279.9,0.6,Inefficient (Slower)
+Fizzy Lifting Drinks,Sugar Shack,Sugar Shack,1273.5,1324.8,-4.03,1728.2,1728.2,0.0,Inefficient (Slower)
+Fizzy Lifting Drinks,Sugar Shack,Secret Factory,1273.5,1319.28,-3.59,1728.2,1172.2,0.74,Inefficient (Slower)
+Fizzy Lifting Drinks,Sugar Shack,The Other Factory,1273.5,1328.81,-4.34,1728.2,1272.6,0.61,Inefficient (Slower)
+Laffy Taffy,Sugar Shack,Lot's O' Nuts,1383.1,1314.35,4.97,1901.2,3036.1,-1.37,Safe & Optimal
+Laffy Taffy,Sugar Shack,Wicked Choccy's,1383.1,1306.6,5.53,1901.2,1289.1,0.74,Safe & Optimal
+Laffy Taffy,Sugar Shack,Sugar Shack,1383.1,1322.04,4.41,1901.2,1901.2,0.0,Safe & Optimal
+Laffy Taffy,Sugar Shack,Secret Factory,1383.1,1315.8,4.87,1901.2,1407.9,0.6,Safe & Optimal
+Laffy Taffy,Sugar Shack,The Other Factory,1383.1,1308.68,5.38,1901.2,1491.8,0.5,Safe & Optimal
+SweeTARTS,Sugar Shack,Lot's O' Nuts,1383.5,1340.46,3.11,1759.2,2438.0,-1.55,Safe & Optimal
+SweeTARTS,Sugar Shack,Wicked Choccy's,1383.5,1336.35,3.41,1759.2,1510.7,0.57,Safe & Optimal
+SweeTARTS,Sugar Shack,Sugar Shack,1383.5,1354.16,2.12,1759.2,1759.2,0.0,Safe & Optimal
+SweeTARTS,Sugar Shack,Secret Factory,1383.5,1348.11,2.56,1759.2,1274.5,1.11,Safe & Optimal
+SweeTARTS,Sugar Shack,The Other Factory,1383.5,1342.71,2.95,1759.2,1292.5,1.07,Safe & Optimal
+Nerds,Sugar Shack,Lot's O' Nuts,1274.0,1346.04,-5.65,1924.4,3421.4,-3.42,Inefficient (Slower)
+Nerds,Sugar Shack,Wicked Choccy's,1274.0,1334.69,-4.76,1924.4,1124.8,1.83,Inefficient (Slower)
+Nerds,Sugar Shack,Sugar Shack,1274.0,1372.01,-7.69,1924.4,1924.4,0.0,Inefficient (Slower)
+Nerds,Sugar Shack,Secret Factory,1274.0,1338.3,-5.05,1924.4,1368.7,1.27,Inefficient (Slower)
+Nerds,Sugar Shack,The Other Factory,1274.0,1337.23,-4.96,1924.4,1503.3,0.96,Inefficient (Slower)
+Hair Toffee,The Other Factory,Lot's O' Nuts,1455.25,1317.92,9.44,1751.2,1758.6,-0.0,Safe & Optimal
+Hair Toffee,The Other Factory,Wicked Choccy's,1455.25,1326.1,8.87,1751.2,1956.7,-0.12,Safe & Optimal
+Hair Toffee,The Other Factory,Sugar Shack,1455.25,1337.47,8.09,1751.2,2092.4,-0.19,Safe & Optimal
+Hair Toffee,The Other Factory,Secret Factory,1455.25,1332.1,8.46,1751.2,1788.0,-0.02,Safe & Optimal
+Hair Toffee,The Other Factory,The Other Factory,1455.25,1333.18,8.39,1751.2,1751.2,0.0,Safe & Optimal
+Everlasting Gobstopper,Secret Factory,Lot's O' Nuts,1394.67,1328.79,4.72,1319.1,1699.9,-0.19,Safe & Optimal
+Everlasting Gobstopper,Secret Factory,Wicked Choccy's,1394.67,1372.68,1.58,1319.1,1320.8,-0.0,Safe & Optimal
+Everlasting Gobstopper,Secret Factory,Sugar Shack,1394.67,1327.76,4.8,1319.1,1846.8,-0.26,Safe & Optimal
+Everlasting Gobstopper,Secret Factory,Secret Factory,1394.67,1342.58,3.73,1319.1,1319.1,0.0,Safe & Optimal
+Everlasting Gobstopper,Secret Factory,The Other Factory,1394.67,1347.35,3.39,1319.1,954.0,0.18,Safe & Optimal
+Fun Dip,Sugar Shack,Lot's O' Nuts,1272.67,1335.17,-4.91,1538.0,2747.4,-3.63,Inefficient (Slower)
+Fun Dip,Sugar Shack,Wicked Choccy's,1272.67,1312.18,-3.11,1538.0,962.1,1.73,Inefficient (Slower)
+Fun Dip,Sugar Shack,Sugar Shack,1272.67,1309.68,-2.91,1538.0,1538.0,0.0,Inefficient (Slower)
+Fun Dip,Sugar Shack,Secret Factory,1272.67,1309.46,-2.89,1538.0,828.5,2.13,Inefficient (Slower)
+Fun Dip,Sugar Shack,The Other Factory,1272.67,1323.25,-3.97,1538.0,914.6,1.87,Inefficient (Slower)

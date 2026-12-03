@@ -1,0 +1,54 @@
+Current_Factory,Region,Product Name,Avg_Lead_Time,Avg_Distance,Total_Orders,Cluster,Route_Status
+Lot's O' Nuts,Atlantic,Wonka Bar - Fudge Mallows,1321.973282442748,3303.851914290971,524,2,Fast Route
+Lot's O' Nuts,Atlantic,Wonka Bar - Nutty Crunch Surprise,1363.1957894736843,3297.1203518625057,475,2,Fast Route
+Lot's O' Nuts,Atlantic,Wonka Bar -Scrumdiddlyumptious,1306.3047138047139,3304.985219257226,594,2,Fast Route
+Lot's O' Nuts,Gulf,Wonka Bar - Fudge Mallows,1304.5807560137457,2699.9505000062577,291,2,Fast Route
+Lot's O' Nuts,Gulf,Wonka Bar - Nutty Crunch Surprise,1322.6148648648648,2670.9101948910816,296,2,Fast Route
+Lot's O' Nuts,Gulf,Wonka Bar -Scrumdiddlyumptious,1314.5451612903225,2704.4221483345846,310,2,Fast Route
+Lot's O' Nuts,Interior,Wonka Bar - Fudge Mallows,1310.8725490196077,1921.5266796692042,408,1,Slow / Congested Route
+Lot's O' Nuts,Interior,Wonka Bar - Nutty Crunch Surprise,1329.8473451327434,1938.8321480597642,452,1,Slow / Congested Route
+Lot's O' Nuts,Interior,Wonka Bar -Scrumdiddlyumptious,1329.9084967320262,1874.727249981579,459,1,Slow / Congested Route
+Lot's O' Nuts,Pacific,Wonka Bar - Fudge Mallows,1315.4594594594594,943.7008913480602,555,0,Moderate Route
+Lot's O' Nuts,Pacific,Wonka Bar - Nutty Crunch Surprise,1304.7703180212013,964.5004454274516,566,0,Moderate Route
+Lot's O' Nuts,Pacific,Wonka Bar -Scrumdiddlyumptious,1332.5045592705167,942.7950683374949,658,0,Moderate Route
+Secret Factory,Atlantic,Lickable Wallpaper,1394.7575757575758,1218.5565427830145,33,0,Moderate Route
+Secret Factory,Atlantic,Wonka Gum,1312.7567567567567,1234.5207893895356,37,0,Moderate Route
+Secret Factory,Gulf,Everlasting Gobstopper,1273.0,1341.032398405598,1,0,Moderate Route
+Secret Factory,Gulf,Lickable Wallpaper,1309.5,962.6536538664901,10,0,Moderate Route
+Secret Factory,Gulf,Wonka Gum,1343.6923076923076,1235.9371620643553,26,0,Moderate Route
+Secret Factory,Interior,Everlasting Gobstopper,1641.0,1371.0343164158603,1,0,Moderate Route
+Secret Factory,Interior,Lickable Wallpaper,1321.4666666666667,570.8546230534337,15,0,Moderate Route
+Secret Factory,Interior,Wonka Gum,1260.2068965517242,769.3299547402552,29,0,Moderate Route
+Secret Factory,Pacific,Everlasting Gobstopper,1270.0,1245.337466083516,1,0,Moderate Route
+Secret Factory,Pacific,Lickable Wallpaper,1307.46875,2421.3624527868365,32,1,Slow / Congested Route
+Secret Factory,Pacific,Wonka Gum,1311.75,2312.3149934405515,28,1,Slow / Congested Route
+Sugar Shack,Atlantic,Fizzy Lifting Drinks,1455.5,1915.4197137899341,2,1,Slow / Congested Route
+Sugar Shack,Atlantic,Fun Dip,1275.0,1933.853534472176,1,1,Slow / Congested Route
+Sugar Shack,Atlantic,Laffy Taffy,1456.1666666666667,1808.6082472032122,6,1,Slow / Congested Route
+Sugar Shack,Atlantic,Nerds,1274.0,1924.4479200073977,4,1,Slow / Congested Route
+Sugar Shack,Atlantic,SweeTARTS,1347.6,1736.190107020461,5,1,Slow / Congested Route
+Sugar Shack,Gulf,Fizzy Lifting Drinks,909.0,2340.034394899783,1,1,Slow / Congested Route
+Sugar Shack,Gulf,Fun Dip,1272.0,1717.30582418185,1,1,Slow / Congested Route
+Sugar Shack,Gulf,Laffy Taffy,1092.0,2587.6096870089004,2,2,Fast Route
+Sugar Shack,Interior,Fizzy Lifting Drinks,1273.5,1050.066325709541,2,0,Moderate Route
+Sugar Shack,Interior,Fun Dip,1271.0,962.9172354869536,1,0,Moderate Route
+Sugar Shack,Interior,Laffy Taffy,1272.0,1046.624644442316,1,0,Moderate Route
+Sugar Shack,Interior,SweeTARTS,1364.75,1625.2933769158553,4,1,Slow / Congested Route
+Sugar Shack,Pacific,Fizzy Lifting Drinks,1274.0,2097.9421681272265,1,1,Slow / Congested Route
+Sugar Shack,Pacific,Laffy Taffy,1638.0,1938.0223748846377,1,1,Slow / Congested Route
+Sugar Shack,Pacific,SweeTARTS,1638.0,2410.0308975489065,1,1,Slow / Congested Route
+The Other Factory,Atlantic,Hair Toffee,1639.0,1534.5150882414998,1,1,Slow / Congested Route
+The Other Factory,Atlantic,Kazookles,1273.1081081081081,1491.794662403543,37,1,Slow / Congested Route
+The Other Factory,Gulf,Hair Toffee,1635.0,858.3322379694011,1,0,Moderate Route
+The Other Factory,Gulf,Kazookles,1252.5,733.9762323121334,18,0,Moderate Route
+The Other Factory,Interior,Kazookles,1206.6363636363637,817.4228840738059,11,0,Moderate Route
+The Other Factory,Pacific,Hair Toffee,1273.5,2306.0222111774087,2,1,Slow / Congested Route
+The Other Factory,Pacific,Kazookles,1309.4666666666667,2666.5253874737027,30,2,Fast Route
+Wicked Choccy's,Atlantic,Wonka Bar - Milk Chocolate,1313.5806451612902,1119.5693328855657,589,0,Moderate Route
+Wicked Choccy's,Atlantic,Wonka Bar - Triple Dazzle Caramel,1325.2851851851851,1094.7049314785306,540,0,Moderate Route
+Wicked Choccy's,Gulf,Wonka Bar - Milk Chocolate,1289.7327327327328,615.1134669795414,333,0,Moderate Route
+Wicked Choccy's,Gulf,Wonka Bar - Triple Dazzle Caramel,1328.669696969697,588.7873808186098,330,0,Moderate Route
+Wicked Choccy's,Interior,Wonka Bar - Milk Chocolate,1329.9653767820773,1378.6158985126292,491,0,Moderate Route
+Wicked Choccy's,Interior,Wonka Bar - Triple Dazzle Caramel,1315.7126948775056,1403.4214195673974,449,0,Moderate Route
+Wicked Choccy's,Pacific,Wonka Bar - Milk Chocolate,1326.09726443769,3453.1588125734406,658,2,Fast Route
+Wicked Choccy's,Pacific,Wonka Bar - Triple Dazzle Caramel,1332.110447761194,3471.3599282656637,670,2,Fast Route
